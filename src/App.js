@@ -6,7 +6,7 @@ import Router from './components/Router';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 function App() {
   return (
-    <div >
+    <div className="App">
       <BrowserRouter>
         <Router />
         <Routes>
